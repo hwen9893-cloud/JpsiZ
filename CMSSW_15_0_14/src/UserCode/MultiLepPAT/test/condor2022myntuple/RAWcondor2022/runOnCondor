@@ -1,0 +1,13 @@
+universe = vanilla
+Executable = SCRIPT
+Should_Transfer_Files = YES
+Transfer_Input_Files = JOBC,COMMAND
+WhenToTransferOutput = ON_EXIT
+request_memory = 2000MB
+request_disk   = 5000MB
+request_cpus   = 1
+Output = condor_treewriter_$(Cluster)_$(Process).stdout
+Error  = condor_treewriter_$(Cluster)_$(Process).stderr
+Log    = condor_treewriter_$(Cluster)_$(Process).log
+notify_user = hwen@mail.tsinghua.edu.cn
+Queue 1

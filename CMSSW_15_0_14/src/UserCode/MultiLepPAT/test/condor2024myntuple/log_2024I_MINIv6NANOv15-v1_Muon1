@@ -1,0 +1,58 @@
+共 275 个 ROOT 文件（来源: ../filelists/2024I_MINIv6NANOv15-v1_Muon1.txt），每批 20 个...
+已生成: runOnCondor_1  (首个文件: mymultilep_1.root, 20 个文件)
+已生成: runOnCondor_2  (首个文件: mymultilep_117.root, 20 个文件)
+已生成: runOnCondor_3  (首个文件: mymultilep_135.root, 20 个文件)
+已生成: runOnCondor_4  (首个文件: mymultilep_153.root, 20 个文件)
+已生成: runOnCondor_5  (首个文件: mymultilep_171.root, 20 个文件)
+已生成: runOnCondor_6  (首个文件: mymultilep_19.root, 20 个文件)
+已生成: runOnCondor_7  (首个文件: mymultilep_207.root, 20 个文件)
+已生成: runOnCondor_8  (首个文件: mymultilep_225.root, 20 个文件)
+已生成: runOnCondor_9  (首个文件: mymultilep_243.root, 20 个文件)
+已生成: runOnCondor_10  (首个文件: mymultilep_261.root, 20 个文件)
+已生成: runOnCondor_11  (首个文件: mymultilep_31.root, 20 个文件)
+已生成: runOnCondor_12  (首个文件: mymultilep_5.root, 20 个文件)
+已生成: runOnCondor_13  (首个文件: mymultilep_68.root, 20 个文件)
+已生成: runOnCondor_14  (首个文件: mymultilep_86.root, 15 个文件)
+共生成 14 个批次，开始提交...
+提交: runOnCondor_1
+Submitting job(s).
+1 job(s) submitted to cluster 11821553.
+提交: runOnCondor_10
+Submitting job(s).
+1 job(s) submitted to cluster 11821554.
+提交: runOnCondor_11
+Submitting job(s).
+1 job(s) submitted to cluster 11821555.
+提交: runOnCondor_12
+Submitting job(s).
+1 job(s) submitted to cluster 11821556.
+提交: runOnCondor_13
+Submitting job(s).
+1 job(s) submitted to cluster 11821557.
+提交: runOnCondor_14
+Submitting job(s).
+1 job(s) submitted to cluster 11821558.
+提交: runOnCondor_2
+Submitting job(s).
+1 job(s) submitted to cluster 11821559.
+提交: runOnCondor_3
+Submitting job(s).
+1 job(s) submitted to cluster 11821560.
+提交: runOnCondor_4
+Submitting job(s).
+1 job(s) submitted to cluster 11821561.
+提交: runOnCondor_5
+Submitting job(s).
+1 job(s) submitted to cluster 11821562.
+提交: runOnCondor_6
+Submitting job(s).
+1 job(s) submitted to cluster 11821563.
+提交: runOnCondor_7
+Submitting job(s).
+1 job(s) submitted to cluster 11821564.
+提交: runOnCondor_8
+Submitting job(s).
+1 job(s) submitted to cluster 11821565.
+提交: runOnCondor_9
+Submitting job(s).
+1 job(s) submitted to cluster 11821566.

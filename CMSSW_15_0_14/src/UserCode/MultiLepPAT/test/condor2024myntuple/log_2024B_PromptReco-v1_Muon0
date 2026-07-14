@@ -1,0 +1,26 @@
+共 119 个 ROOT 文件（来源: ../filelists/2024B_PromptReco-v1_Muon0.txt），每批 20 个...
+已生成: runOnCondor_1  (首个文件: mymultilep_1.root, 20 个文件)
+已生成: runOnCondor_2  (首个文件: mymultilep_117.root, 20 个文件)
+已生成: runOnCondor_3  (首个文件: mymultilep_28.root, 20 个文件)
+已生成: runOnCondor_4  (首个文件: mymultilep_46.root, 20 个文件)
+已生成: runOnCondor_5  (首个文件: mymultilep_64.root, 20 个文件)
+已生成: runOnCondor_6  (首个文件: mymultilep_82.root, 19 个文件)
+共生成 6 个批次，开始提交...
+提交: runOnCondor_1
+Submitting job(s).
+1 job(s) submitted to cluster 11821003.
+提交: runOnCondor_2
+Submitting job(s).
+1 job(s) submitted to cluster 11821004.
+提交: runOnCondor_3
+Submitting job(s).
+1 job(s) submitted to cluster 11821005.
+提交: runOnCondor_4
+Submitting job(s).
+1 job(s) submitted to cluster 11821006.
+提交: runOnCondor_5
+Submitting job(s).
+1 job(s) submitted to cluster 11821007.
+提交: runOnCondor_6
+Submitting job(s).
+1 job(s) submitted to cluster 11821008.

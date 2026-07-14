@@ -1,0 +1,283 @@
+{
+  "ADDEDBF": {},
+  "ADDEDDIR": {},
+  "BFCACHE": {
+    "config/BuildFile.xml": 1757508610.0,
+    "src/UserCode/MultiLepPAT/src/BuildFile.xml": 1779437209.0
+  },
+  "CLASSDATA": [
+    [
+      [
+        "",
+        "Project"
+      ],
+      [
+        "BigProducts",
+        "SubSystem"
+      ],
+      [
+        "",
+        "BigProduct"
+      ],
+      [
+        "",
+        "donothing"
+      ]
+    ],
+    [
+      [
+        "",
+        "Project"
+      ],
+      [
+        "",
+        "SubSystem"
+      ],
+      [
+        "",
+        "Package"
+      ],
+      [
+        "scripts",
+        "scripts"
+      ]
+    ],
+    [
+      [
+        "",
+        "Project"
+      ],
+      [
+        "Documentation",
+        "Documentation"
+      ],
+      [
+        "",
+        "doc"
+      ]
+    ],
+    [
+      [
+        "",
+        "Project"
+      ],
+      [
+        "",
+        "SubSystem"
+      ],
+      [
+        "",
+        "Package"
+      ],
+      [
+        "src",
+        "library"
+      ]
+    ],
+    [
+      [
+        "",
+        "Project"
+      ],
+      [
+        "",
+        "SubSystem"
+      ],
+      [
+        "",
+        "Package"
+      ],
+      [
+        "bin",
+        "binary"
+      ]
+    ],
+    [
+      [
+        "",
+        "Project"
+      ],
+      [
+        "",
+        "SubSystem"
+      ],
+      [
+        "",
+        "Package"
+      ],
+      [
+        "test",
+        "test"
+      ]
+    ],
+    [
+      [
+        "",
+        "Project"
+      ],
+      [
+        "",
+        "SubSystem"
+      ],
+      [
+        "",
+        "Package"
+      ],
+      [
+        "plugins",
+        "plugins"
+      ]
+    ],
+    [
+      [
+        "",
+        "Project"
+      ],
+      [
+        "",
+        "SubSystem"
+      ],
+      [
+        "",
+        "Package"
+      ],
+      [
+        "python",
+        "python"
+      ]
+    ],
+    [
+      [
+        "",
+        "Project"
+      ],
+      [
+        "LCG",
+        "SubSystem"
+      ],
+      [
+        "",
+        "Package"
+      ],
+      [
+        "tests",
+        "binary"
+      ]
+    ]
+  ],
+  "CLASSMAP": {
+    "config": [
+      "Project",
+      "config",
+      ""
+    ],
+    "src": [
+      "Project",
+      "src",
+      ""
+    ],
+    "src/UserCode": [
+      "SubSystem",
+      "src/UserCode",
+      ""
+    ],
+    "src/UserCode/MultiLepPAT": [
+      "Package",
+      "src/UserCode/MultiLepPAT",
+      ""
+    ],
+    "src/UserCode/MultiLepPAT/data": [
+      "Package",
+      "src/UserCode/MultiLepPAT",
+      "data"
+    ],
+    "src/UserCode/MultiLepPAT/doc": [
+      "Package",
+      "src/UserCode/MultiLepPAT",
+      "doc"
+    ],
+    "src/UserCode/MultiLepPAT/interface": [
+      "Package",
+      "src/UserCode/MultiLepPAT",
+      "interface"
+    ],
+    "src/UserCode/MultiLepPAT/python": [
+      "python",
+      "src/UserCode/MultiLepPAT/python",
+      ""
+    ],
+    "src/UserCode/MultiLepPAT/src": [
+      "library",
+      "src/UserCode/MultiLepPAT/src",
+      ""
+    ],
+    "src/UserCode/MultiLepPAT/test": [
+      "test",
+      "src/UserCode/MultiLepPAT/test",
+      ""
+    ],
+    "src/UserCode/MultiLepPAT/test/Jpsiz_2022_test": [
+      "test",
+      "src/UserCode/MultiLepPAT/test",
+      "Jpsiz_2022_test"
+    ],
+    "src/UserCode/MultiLepPAT/test/Jpsiz_2024_test": [
+      "test",
+      "src/UserCode/MultiLepPAT/test",
+      "Jpsiz_2024_test"
+    ],
+    "src/UserCode/MultiLepPAT/test/condor2022myntuple": [
+      "test",
+      "src/UserCode/MultiLepPAT/test",
+      "condor2022myntuple"
+    ],
+    "src/UserCode/MultiLepPAT/test/condor2024Bmyntuple": [
+      "test",
+      "src/UserCode/MultiLepPAT/test",
+      "condor2024Bmyntuple"
+    ],
+    "src/UserCode/MultiLepPAT/test/condor2024myntuple": [
+      "test",
+      "src/UserCode/MultiLepPAT/test",
+      "condor2024myntuple"
+    ],
+    "src/UserCode/MultiLepPAT/test/makeclass": [
+      "test",
+      "src/UserCode/MultiLepPAT/test",
+      "makeclass"
+    ]
+  },
+  "DIRCACHE": {
+    "config": [
+      1757522267.0
+    ],
+    "src": [
+      1779437018.0,
+      "src/UserCode"
+    ],
+    "src/UserCode": [
+      1779437229.0,
+      "src/UserCode/MultiLepPAT"
+    ],
+    "src/UserCode/MultiLepPAT": [
+      1781158857.0,
+      "src/UserCode/MultiLepPAT/test",
+      "src/UserCode/MultiLepPAT/python",
+      "src/UserCode/MultiLepPAT/src"
+    ],
+    "src/UserCode/MultiLepPAT/python": [
+      1779437208.0
+    ],
+    "src/UserCode/MultiLepPAT/src": [
+      1782138195.0
+    ],
+    "src/UserCode/MultiLepPAT/test": [
+      1782125440.0
+    ]
+  },
+  "PACKMAP": {
+    "src/UserCode/MultiLepPAT": "src/UserCode/MultiLepPAT/src"
+  },
+  "REMOVEDBF": {},
+  "REMOVEDDIR": {}
+}

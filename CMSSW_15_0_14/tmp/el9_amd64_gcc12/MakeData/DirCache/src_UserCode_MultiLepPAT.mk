@@ -1,0 +1,2 @@
+ALL_PACKAGES += UserCode/MultiLepPAT
+subdirs_src_UserCode_MultiLepPAT := src_UserCode_MultiLepPAT_test src_UserCode_MultiLepPAT_python src_UserCode_MultiLepPAT_src

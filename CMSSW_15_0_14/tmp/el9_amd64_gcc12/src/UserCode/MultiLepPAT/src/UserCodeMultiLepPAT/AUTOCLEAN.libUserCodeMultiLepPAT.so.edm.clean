@@ -1,0 +1,2 @@
+01:/usr/bin/rm -f lib/el9_amd64_gcc12/pluginUserCodeMultiLepPAT.so lib/el9_amd64_gcc12/UserCodeMultiLepPAT.edmplugin
+90:edmPluginRefresh lib/el9_amd64_gcc12
